@@ -26,7 +26,7 @@ This is a decentralized finance (DeFi) protocol designed for asset management, s
 - **Admin/Deployer:** `0xA1C6808b8f08D091e2826C9640Be302a310655E1`
 
 ### User Guide:
-1. **Approve Token:** Before interacting, visit the [USDC BaseScan page](https://basescan.org/address/0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913#writeContract). Locate the `approve` function. Enter our contract address as the `spender` and your desired amount.
+1. **Approve Token:** Before interacting, visit the [USDC BaseScan page](https://basescan.org/address/0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913#writeContract). Locate the `approve` function. Enter our contract address as the `spender` and your desired amount..
 2. **Interact:** To use `stake` or `bridge` features, visit our [Main Contract page](https://basescan.org/address/0x32FB726F86ef6a70017B12914d5e49a477B15171#writeContract), connect your wallet, and execute the desired function.
 
 ---
